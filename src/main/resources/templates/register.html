@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+        <h2>Create Account</h2>
+
+        <div class="form-group">
+            <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required>
+        </div>
+
+        <div class="form-group">
+            <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required>
+        </div>
+
+        <div class="form-group">
+            <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required>
+        </div>
+
+        <div class="form-group">
+            <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    required>
+        </div>
+
+        <button onclick="registerUser()">
+            Register
+        </button>
+
+        <p id="message" class="message"></p>
+
+        <div class="footer-link">
+            Already have an account?
+            <a href="/login">Login</a>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/css/js/register.js"></script>
+
+</body>
+</html>
